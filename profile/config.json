@@ -1,0 +1,162 @@
+{
+  "username": "chucongnghia",
+  "name": "NGHIA",
+  "fullName": "Chu Cong Nghia",
+  "role": "Security-minded developer building web apps, OSINT tools and ML experiments",
+  "location": "Vietnam",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "size": 1
+    }
+  },
+  "about": [
+    {
+      "message": "building a malware classifier with static and dynamic features",
+      "date": "today"
+    },
+    {
+      "message": "learning Telethon and heuristics for Telegram OSINT",
+      "date": "this week"
+    },
+    {
+      "message": "shipped an HRM system on Next.js + Supabase",
+      "date": "last month"
+    },
+    {
+      "message": "wrote my first line of code",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Supabase",
+      "icon": "supabase"
+    },
+    {
+      "name": "Flask",
+      "icon": "flask"
+    },
+    {
+      "name": "SQLite",
+      "icon": "sqlite"
+    },
+    {
+      "name": "Jupyter",
+      "icon": "jupyter"
+    },
+    {
+      "name": "scikit-learn",
+      "icon": "scikitlearn"
+    },
+    {
+      "name": "Pandas",
+      "icon": "pandas"
+    },
+    {
+      "name": "Kali Linux",
+      "icon": "kalilinux"
+    },
+    {
+      "name": "Bash",
+      "icon": "gnubash"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ml-malware-static-dynamic",
+      "url": "https://github.com/chucongnghia/ml-malware-static-dynamic",
+      "description": "Static and dynamic malware analysis with machine learning.",
+      "language": "Python",
+      "tags": [
+        "security",
+        "ml",
+        "malware"
+      ]
+    },
+    {
+      "name": "telegram_osint",
+      "url": "https://github.com/chucongnghia/telegram_osint",
+      "description": "Collects Telegram posts and scores them for calls to illegal activity.",
+      "language": "Python",
+      "tags": [
+        "osint",
+        "telethon",
+        "sqlite"
+      ]
+    },
+    {
+      "name": "HRM-tech",
+      "url": "https://github.com/chucongnghia/HRM-tech",
+      "description": "Human resources management system with dashboards and role-based access.",
+      "language": "TypeScript",
+      "tags": [
+        "nextjs",
+        "supabase"
+      ]
+    },
+    {
+      "name": "zombie_jev_game",
+      "url": "https://github.com/chucongnghia/zombie_jev_game",
+      "description": "Top-down Pygame zombie survival game played by a tactical AI.",
+      "language": "Python",
+      "tags": [
+        "pygame",
+        "ai",
+        "game"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/chucongnghia"
+    },
+    {
+      "label": "Email",
+      "icon": "mail",
+      "url": "mailto:chucongminh.qc2005@gmail.com"
+    }
+  ],
+  "languages": {
+    "exclude": [
+      "Jupyter Notebook"
+    ],
+    "top": 5
+  }
+}
